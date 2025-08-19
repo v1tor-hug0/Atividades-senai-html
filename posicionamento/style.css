@@ -1,0 +1,86 @@
+.div-flex {
+    background-color: aqua;
+    display: flex;
+    margin-top: 50px;
+}
+
+img {
+    width: 200px ;
+}
+
+.fantasma {
+    width: 130px;
+}
+
+.espacado1 {
+    justify-content: space-between;
+}
+
+.espacado2 {
+    justify-content: space-around;
+}
+
+.centralizado {
+    justify-content: center;
+}
+
+.direita {
+    justify-content: end;
+}
+
+.direita-amarelo {
+    justify-content: space-between;
+}
+
+.amarelo {
+    background-color: yellow;
+    align-items: center;
+}
+
+.amarelo2 {
+    background-color: yellow;
+    width: 960px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.amarelo3 {
+    background-color: yellow;
+    align-items: center;
+    margin-right: 87px;
+}
+
+.vertical{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 960px;
+}
+
+
+.amarelo4 {
+    width: 600px;
+    background-color: yellow;
+}
+
+.vertical2 {    
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 960px;
+}
+
+.cima {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #E8B6FF;
+}
+
+.baixo {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: #E8B6FF;
+}

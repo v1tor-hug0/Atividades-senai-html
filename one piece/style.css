@@ -1,0 +1,113 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+
+body {
+    background-color: rgb(254, 242, 228);
+}
+
+header {
+    background-color: #ff5353;
+    text-align: center;
+    justify-content: center;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    height: 50px;
+}
+
+.navlinks {
+    list-style-type: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navlinks li {
+    display: flex;
+    text-align: center;
+}
+
+.navlinks a {
+    text-decoration: none;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.navlinks a .link {
+    padding: 8px;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.banner {
+    background-image: linear-gradient(180deg, rgba(255, 255, 255, 0), rgba(166, 166, 166, 0.5)), url(irmaos.jpeg);
+    padding: 150px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    object-fit: cover;
+}
+
+.botao {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    margin-top: 20px;
+    box-shadow: #861a1a;
+}
+
+.botaob {
+    color: white;
+    cursor: pointer;
+    text-decoration: none;
+    border: none;
+    background-color: #ff5353;
+    padding: 20px 200px;
+    border-radius: 10px;
+    box-shadow: 10px 10px 5px #861a1a;
+}
+
+.botaob:hover {
+    background-image:  linear-gradient(180deg, rgba(255, 255, 255, 0), rgba(166, 166, 166, 0.5));
+}
+
+.titulo-anime {
+    padding: 50px;
+    background-color: #ff5353;
+    font-size: 40px;
+    text-align: center;
+    color: white;
+}
+
+.fundo {
+    width: 100%;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.card-video {
+    border-top: 15px solid #861a1a;
+    margin-top: 10px;
+    /* margin-left: 200px; */
+    padding: 15px;
+    background-color: #ffffff;
+    text-align: center; 
+}
+
+.card-video h4 {
+
+}
